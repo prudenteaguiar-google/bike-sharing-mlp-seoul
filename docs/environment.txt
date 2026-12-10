@@ -1,0 +1,23 @@
+EXECUTION ENVIRONMENT OF THE EXPERIMENTS (for reproducibility of the work and the article)
+Recorded on: 2026-10-31 16:44
+
+Python......: 3.13.14
+NumPy.......: 2.5.3
+pandas......: 3.0.5
+matplotlib..: 3.11.2
+System......: Windows-11-10.0.26200-SP0
+Processor...: Intel64 Family 6 Model 186 Stepping 3, GenuineIntel
+Logical cores: 12
+
+The network (mlp.py, elman.py) uses NumPy only; no machine-learning library
+(PyTorch, scikit-learn) takes part in training. Fixed seeds in all
+experiments: the same seeds and the same data reproduce the results exactly
+(checked on 31/10/2026 for exp01_B, exp01_B_xin, exp04_B and exp04_B_xin).
+
+Dataset: UCI Bike Sharing Dataset, hour.csv (17,379 records), DOI 10.24432/C5W894,
+downloaded on 28/10/2026 from https://archive.ics.uci.edu/static/public/275/bike+sharing+dataset.zip
+md5 of data/raw/hour.csv: d50bd5a6f55131e72a7bedc334e2fce1
+
+Addendum (25/11/2026): the LSTM reference of exp19 (lstm.py, 11/11/2026) is the only
+network that uses a machine-learning library: PyTorch 2.14.0+cpu. The MLP, Elman, ELM
+and RBF networks still use NumPy only.
